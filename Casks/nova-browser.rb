@@ -12,7 +12,7 @@ cask "nova-browser" do
   homepage "https://nova-browser.org"
 
   auto_updates true
-  depends_on macos: ">= :catalina"
+  depends_on macos: ">= :monterey"
 
   app "Nova Browser.app"
 
