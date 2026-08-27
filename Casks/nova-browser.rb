@@ -2,8 +2,8 @@ cask "nova-browser" do
   arch arm: "arm64", intel: "x64"
 
   version "1.1.0"
-  sha256 arm:   "3d5808e100a07203c167bc735e923d8ca138aa8604994cea5924c0d9a41bb13c",
-         intel: "a1a2a2e12ff9a786afd61cfa8bb69a65aa5ac66f564c14376d7febb4d80966e6"
+  sha256 arm:   "c6b6e5d0b54b6522100b709a71df86d1786226a6b59f6b1406f0e3baf127aa17",
+         intel: "b28d2eabee676175e0e53140c55f52ad198cdb46c727ac052121ed5031f7ffe5"
 
   url "https://github.com/unitybtw/nova-browser/releases/download/v#{version}/Nova-Browser-#{arch}.dmg",
       verified: "github.com/unitybtw/nova-browser/"
@@ -12,7 +12,7 @@ cask "nova-browser" do
   homepage "https://nova-browser.org"
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: ">= :monterey"
 
   app "Nova Browser.app"
 
